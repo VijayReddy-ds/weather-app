@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurum Weather | Premium Predictions</title>
+    <meta name="description" content="Get accurate 10-hour weather predictions by city name or pincode.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <div class="app-container">
+        <header>
+            <h1 class="logo">Aurum Weather</h1>
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search City or Pincode..." autocomplete="off">
+                <button id="search-btn">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+            </div>
+        </header>
+
+        <main id="weather-display" class="hidden">
+            <section class="current-weather">
+                <div class="glass-card main-card">
+                    <div class="location-info">
+                        <h2 id="city-name">Mumbai</h2>
+                        <p id="current-date">Friday, 24 April</p>
+                    </div>
+                    <div class="temp-display">
+                        <span id="current-temp">28</span><span class="unit">°C</span>
+                    </div>
+                    <div class="weather-condition">
+                        <p id="condition-text">Partly Cloudy</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="forecast-section">
+                <h3>10-Hour Forecast</h3>
+                <div id="hourly-forecast" class="forecast-container">
+                    <!-- Hourly items will be injected here -->
+                </div>
+            </section>
+        </main>
+
+        <div id="loader" class="hidden">
+            <div class="spinner"></div>
+        </div>
+
+        <div id="error-message" class="hidden">
+            <p>Could not find location. Please try again.</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
